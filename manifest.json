@@ -1,0 +1,12 @@
+{
+  "id": "com.nodra.hello",
+  "name": "Hello Example",
+  "version": "1.0.0",
+  "api_version": "1.0.0",
+  "description": "Reference self-contained plugin: a block, a node type, and a panel. Build with `npm run build:plugin -- plugins/hello`.",
+  "author": "Nodra",
+  "permissions": ["blocks", "node-types", "panels", "flow-read"],
+  "main": "index.js",
+  "category": "example",
+  "keywords": ["example", "reference", "self-contained"]
+}
